@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+pypdf
+faiss-cpu
+rank-bm25
+sentence-transformers
+langchain
+langchain-groq
+langchain-google-genai
